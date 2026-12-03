@@ -146,8 +146,7 @@ Network          OSM pedestrian network
 * [x] 정책 대응 유형 정리
 * [x] Conference paper 작성
 * [x] Conference poster 제작
-* [ ] Conference presentation
-* [ ] 후속 분석 및 연구 확장
+* [x] Conference presentation
 
 ## Materials
 
